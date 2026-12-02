@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b1220;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 20px;
+  background: #131e30;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 20px;
+}
+
+.status {
+  color: #fbbf24;
+  font-size: 12px;
+}
+
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 15px;
+}
+
+.hero {
+  background: linear-gradient(120deg, #19375b, #14243a);
+  padding: 25px;
+  border-radius: 18px;
+  margin-bottom: 15px;
+}
+
+.hero h2 {
+  font-size: 23px;
+}
+
+.hero p {
+  color: #b9c9dd;
+}
+
+.settings {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.settings span {
+  background: #263b58;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.panel {
+  background: #131e30;
+  border: 1px solid #26364d;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.panel h3 {
+  margin-top: 0;
+}
+
+button {
+  background: #60a5fa;
+  color: #071426;
+  border: 0;
+  padding: 13px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.secondary {
+  background: #263b58;
+  color: white;
+}
+
+.market-status {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #26364d;
+}
+
+.waiting {
+  color: #fbbf24;
+}
+
+.empty {
+  color: #9aabc2;
+}
+
+.signal {
+  padding: 13px;
+  margin: 10px 0;
+  background: #1c2b40;
+  border-radius: 10px;
+}
+
+.call {
+  color: #34d399;
+}
+
+.put {
+  color: #fb7185;
+}
+
+.notice {
+  background: #332919;
+  color: #f5d59a;
+  padding: 15px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #8495ac;
+  font-size: 12px;
+}
