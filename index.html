@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>OTC Signals</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<header>
+  <h1>OTC SIGNALS</h1>
+  <span class="status">● النظام التجريبي</span>
+</header>
+
+<main>
+  <section class="hero">
+    <h2>منصة تحليل إشارات OTC</h2>
+    <p>إشارات تداول يدوية لمنصة Pocket Option</p>
+    <div class="settings">
+      <span>السوق: OTC</span>
+      <span>مدة الصفقة: 5 دقائق</span>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h3>الإشعارات</h3>
+    <p id="notificationStatus">الإشعارات غير مفعّلة</p>
+    <button id="enableNotifications">
+      تفعيل إشعارات الهاتف
+    </button>
+    <button id="testNotification" class="secondary">
+      اختبار الإشعار والصوت
+    </button>
+  </section>
+
+  <section class="panel">
+    <h3>حالة السوق</h3>
+    <div class="market-status">
+      <span>مصدر أسعار OTC</span>
+      <strong class="waiting">غير متصل</strong>
+    </div>
+    <div class="market-status">
+      <span>محرك التحليل</span>
+      <strong class="waiting">بانتظار الربط</strong>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h3>آخر الإشارات</h3>
+    <div id="signals">
+      <p class="empty">لا توجد إشارات حتى الآن</p>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h3>إعدادات الصوت</h3>
+    <label>
+      تشغيل صوت التنبيه
+      <input type="checkbox" id="soundEnabled" checked>
+    </label>
+  </section>
+
+  <section class="notice">
+    هذه نسخة أولية. لا توجد إشارات تداول حقيقية قبل ربط
+    مصدر أسعار OTC موثوق والتحقق من استراتيجية التحليل.
+  </section>
+</main>
+
+<footer>
+  OTC SIGNALS © 2026
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
